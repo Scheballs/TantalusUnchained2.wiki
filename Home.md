@@ -30,7 +30,7 @@ You are a lowly being who has uncovered clues left behind from what you can only
 * AI Compute Node
 
 ## Resources unique to Tantalus Unchained
-* [Raw Resources](https://github.com/Scheballs/TantalusUnchained2/wiki/Raw-Resources#raw-resources-tier-0)
+* [Raw Resources](https://github.com/Scheballs/TantalusUnchained2/wiki/Resources#raw-resources-tier-0)
 * [Processed Resources](https://github.com/Scheballs/TantalusUnchained2/wiki/Resources#processed-resources-tier-1)
 * [Refined Materials](https://github.com/Scheballs/TantalusUnchained2/wiki/Resources#refined-materials-tier-2)
 * [Specialized Materials](https://github.com/Scheballs/TantalusUnchained2/wiki/Resources#specialized-materials-tier-3)
