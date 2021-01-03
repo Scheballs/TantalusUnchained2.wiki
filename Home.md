@@ -30,11 +30,11 @@ You are a lowly being who has uncovered clues left behind from what you can only
 * AI Compute Node
 
 ## Resources unique to Tantalus Unchained
-* [Raw Resources](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#raw-resources-tier-0)
-* [Processed Resources](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#processed-resources-tier-1)
-* [Refined Materials](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#refined-materials-tier-2)
-* [Specialized Materials](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#specialized-materials-tier-3)
-* [Advanced Components](https://github.com/tlannigan/TantalusUnchained/wiki/Resources#advanced-components-tier-4)
+* [Raw Resources](https://github.com/Scheballs/TantalusUnchained2/wiki/Raw-Resources#raw-resources-tier-0)
+* [Processed Resources](https://github.com/Scheballs/TantalusUnchained2/wiki/Resources#processed-resources-tier-1)
+* [Refined Materials](https://github.com/Scheballs/TantalusUnchained2/wiki/Resources#refined-materials-tier-2)
+* [Specialized Materials](https://github.com/Scheballs/TantalusUnchained2/wiki/Resources#specialized-materials-tier-3)
+* [Advanced Components](https://github.com/Scheballs/TantalusUnchained2/wiki/Resources#advanced-components-tier-4)
 
 ## Upgrade Tiers
 * Mk I Basic
